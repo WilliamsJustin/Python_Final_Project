@@ -1,0 +1,45 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+*.egg
+*.whl
+
+# ===== Node / 前端（用不到这些行，直接删掉即可）=====
+node_modules/
+.next/
+out/
+npm-debug.log*
+yarn-error.log*
+
+# ===== 密钥 / 环境变量 =====
+# .env.example 允许进库当模板，其余 .env 一律不进
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+credentials.json
+
+# ===== 编辑器 / 系统 =====
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== 临时文件 / 日志 =====
+# ~$ 开头的是 Word/Excel 打开文档时生成的锁文件，关掉后残留
+~$*
+*.tmp
+*.log
+.cache/
