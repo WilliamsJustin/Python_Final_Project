@@ -1,0 +1,894 @@
+{
+  "videos": [
+    {
+      "video_id": "v029",
+      "title": "减脂餐食谱·第25期",
+      "tags": [
+        "穿搭",
+        "影视",
+        "美食"
+      ],
+      "play_count": 969180,
+      "like_count": 121788,
+      "publish_time": "2024-12-03 07:37",
+      "duration": 15,
+      "author": "静静"
+    },
+    {
+      "video_id": "v062",
+      "title": "摄影构图技巧·第26期",
+      "tags": [
+        "游戏",
+        "教育"
+      ],
+      "play_count": 9999999999,
+      "like_count": 66,
+      "publish_time": "2024-12-01 09:35",
+      "duration": 18,
+      "author": "大熊"
+    },
+    {
+      "video_id": "v004",
+      "title": "厨房小技巧·第98期",
+      "tags": [
+        "科技",
+        "宠物",
+        "音乐"
+      ],
+      "play_count": 3967850,
+      "like_count": 569129,
+      "publish_time": "2024-12-07 11:49",
+      "duration": 289,
+      "author": "柚子"
+    },
+    {
+      "video_id": "v051",
+      "title": "居家健身动作·第97期",
+      "tags": [
+        "游戏",
+        "健身"
+      ],
+      "play_count": 438205,
+      "like_count": 22339,
+      "publish_time": "2024-12-07 16:45",
+      "duration": 85,
+      "author": "木子"
+    },
+    {
+      "video_id": "v064",
+      "title": "居家健身动作·第22期",
+      "tags": [],
+      "play_count": 93316,
+      "like_count": 1501,
+      "publish_time": "2024-12-05 15:13",
+      "duration": 250,
+      "author": "大熊"
+    },
+    {
+      "video_id": "v027",
+      "title": "新手机上手体验·第49期",
+      "tags": [
+        "美食"
+      ],
+      "play_count": 4478433,
+      "like_count": 167477,
+      "publish_time": "2024-12-01 15:32",
+      "duration": 136,
+      "author": "晴天"
+    },
+    {
+      "video_id": "v044",
+      "title": "十分钟早餐教程·第9期",
+      "tags": [
+        "健身"
+      ],
+      "play_count": 603980,
+      "like_count": 87384,
+      "publish_time": "2024-12-04 08:55",
+      "duration": 24,
+      "author": "小A"
+    },
+    {
+      "video_id": "v033",
+      "title": "高效学习法·第38期",
+      "tags": [
+        "宠物",
+        "音乐",
+        "教育"
+      ],
+      "play_count": 1741023,
+      "like_count": 204653,
+      "publish_time": "2024-12-05 10:26",
+      "duration": 134,
+      "author": "大熊"
+    },
+    {
+      "video_id": "v053",
+      "title": "城市探店·第37期",
+      "tags": [
+        "健身"
+      ],
+      "play_count": 949,
+      "like_count": 134,
+      "publish_time": "2024-12-07 02:18",
+      "duration": 78,
+      "author": "小C"
+    },
+    {
+      "video_id": "v030",
+      "title": "萌宠日常记录·第48期",
+      "tags": [
+        "游戏",
+        "穿搭",
+        "健身"
+      ],
+      "play_count": 429553,
+      "like_count": 19760,
+      "publish_time": "2024-12-06 15:57",
+      "duration": 48,
+      "author": "大熊"
+    },
+    {
+      "video_id": "v063",
+      "title": "居家健身动作·第9期",
+      "tags": [
+        "宠物",
+        "科技",
+        "教育"
+      ],
+      "play_count": 357,
+      "like_count": 19,
+      "publish_time": "2024/13/40",
+      "duration": 222,
+      "author": "小B"
+    },
+    {
+      "video_id": "v012",
+      "title": "高效学习法·第81期",
+      "tags": [
+        "宠物",
+        "科技"
+      ],
+      "play_count": 41617,
+      "like_count": 5260,
+      "publish_time": "2024-12-01 04:33",
+      "duration": 12,
+      "author": "小A"
+    },
+    {
+      "video_id": "v009",
+      "title": "萌宠日常记录·第21期",
+      "tags": [
+        "影视",
+        "教育"
+      ],
+      "play_count": 472587,
+      "like_count": 60474,
+      "publish_time": "2024-12-04 15:52",
+      "duration": 13,
+      "author": "老周"
+    },
+    {
+      "video_id": "v050",
+      "title": "高效学习法·第58期",
+      "tags": [
+        "音乐",
+        "游戏"
+      ],
+      "play_count": 11220,
+      "like_count": 1083,
+      "publish_time": "2024-12-05 21:23",
+      "duration": 178,
+      "author": "静静"
+    },
+    {
+      "video_id": "v038",
+      "title": "周末徒步 vlog·第66期",
+      "tags": [
+        "游戏",
+        "科技",
+        "教育"
+      ],
+      "play_count": 4703,
+      "like_count": 566,
+      "publish_time": "2024-12-07 18:45",
+      "duration": 143,
+      "author": "小C"
+    },
+    {
+      "video_id": "v057",
+      "title": "",
+      "tags": [
+        "影视",
+        "宠物"
+      ],
+      "play_count": 342,
+      "like_count": 34,
+      "publish_time": "2024-11-30 17:50",
+      "duration": 46,
+      "author": "小A"
+    },
+    {
+      "video_id": "v040",
+      "title": "编程入门·第67期",
+      "tags": [
+        "宠物",
+        "影视"
+      ],
+      "play_count": 85630,
+      "like_count": 2879,
+      "publish_time": "2024-12-06 11:53",
+      "duration": 291,
+      "author": "静静"
+    },
+    {
+      "video_id": "v008",
+      "title": "减脂餐食谱·第40期",
+      "tags": [
+        "科技",
+        "教育"
+      ],
+      "play_count": 899,
+      "like_count": 65,
+      "publish_time": "2024-11-28 01:21",
+      "duration": 173,
+      "author": "大熊"
+    },
+    {
+      "video_id": "v005",
+      "title": "翻唱热门歌曲·第50期",
+      "tags": [
+        "教育",
+        "游戏"
+      ],
+      "play_count": 247091,
+      "like_count": 5029,
+      "publish_time": "2024-11-27 13:50",
+      "duration": 248,
+      "author": "小C"
+    },
+    {
+      "video_id": "v046",
+      "title": "热门游戏攻略·第83期",
+      "tags": [
+        "宠物"
+      ],
+      "play_count": 39096,
+      "like_count": 4946,
+      "publish_time": "2024-12-02 15:08",
+      "duration": 193,
+      "author": "晴天"
+    },
+    {
+      "video_id": "v045",
+      "title": "编程入门·第6期",
+      "tags": [
+        "健身"
+      ],
+      "play_count": 298080,
+      "like_count": 22199,
+      "publish_time": "2024-11-29 19:28",
+      "duration": 143,
+      "author": "大熊"
+    },
+    {
+      "video_id": "v059",
+      "title": "夏日穿搭分享·第79期",
+      "tags": [
+        "音乐"
+      ],
+      "play_count": "abc",
+      "like_count": 6541,
+      "publish_time": "2024-12-08 06:28",
+      "duration": 87,
+      "author": "阿哲"
+    },
+    {
+      "video_id": "v028",
+      "title": "萌宠日常记录·第80期",
+      "tags": [
+        "穿搭",
+        "影视"
+      ],
+      "play_count": 816,
+      "like_count": 13,
+      "publish_time": "2024-11-26 07:01",
+      "duration": 23,
+      "author": "大熊"
+    },
+    {
+      "video_id": "v043",
+      "title": "翻唱热门歌曲·第32期",
+      "tags": [
+        "宠物"
+      ],
+      "play_count": 385,
+      "like_count": 23,
+      "publish_time": "2024-12-07 22:10",
+      "duration": 70,
+      "author": "小C"
+    },
+    {
+      "video_id": "v003",
+      "title": "热门游戏攻略·第46期",
+      "tags": [
+        "美食",
+        "教育"
+      ],
+      "play_count": 646,
+      "like_count": 2,
+      "publish_time": "2024-12-03 06:36",
+      "duration": 34,
+      "author": "晴天"
+    },
+    {
+      "video_id": "v049",
+      "title": "高效学习法·第22期",
+      "tags": [
+        "宠物",
+        "穿搭",
+        "旅行"
+      ],
+      "play_count": 3444683,
+      "like_count": 196305,
+      "publish_time": "2024-12-06 10:45",
+      "duration": 293,
+      "author": "老周"
+    },
+    {
+      "video_id": "v054",
+      "title": "减脂餐食谱·第67期",
+      "tags": [
+        "科技"
+      ],
+      "play_count": 879,
+      "like_count": 92,
+      "publish_time": "2024-12-03 16:26",
+      "duration": 220,
+      "author": "小B"
+    },
+    {
+      "video_id": "v020",
+      "title": "露营装备测评·第44期",
+      "tags": [
+        "宠物",
+        "穿搭"
+      ],
+      "play_count": 227,
+      "like_count": 25,
+      "publish_time": "2024-12-03 21:14",
+      "duration": 263,
+      "author": "静静"
+    },
+    {
+      "video_id": "v007",
+      "title": "高效学习法·第67期",
+      "tags": [
+        "游戏",
+        "音乐",
+        "宠物"
+      ],
+      "play_count": 729402,
+      "like_count": 62405,
+      "publish_time": "2024-12-01 17:56",
+      "duration": 85,
+      "author": "小B"
+    },
+    {
+      "video_id": "v021",
+      "title": "编程入门·第61期",
+      "tags": [
+        "教育"
+      ],
+      "play_count": 46094,
+      "like_count": 3947,
+      "publish_time": "2024-12-07 15:56",
+      "duration": 120,
+      "author": "柚子"
+    },
+    {
+      "video_id": "v066",
+      "title": "翻唱热门歌曲·第61期",
+      "tags": [
+        "健身",
+        "宠物",
+        "旅行"
+      ],
+      "like_count": 4141,
+      "publish_time": "2024-12-02 04:46",
+      "duration": 71,
+      "author": "静静"
+    },
+    {
+      "video_id": "v013",
+      "title": "城市探店·第7期",
+      "tags": [
+        "科技",
+        "旅行"
+      ],
+      "play_count": 441,
+      "like_count": 12,
+      "publish_time": "2024-12-07 18:36",
+      "duration": 246,
+      "author": "阿哲"
+    },
+    {
+      "video_id": "v031",
+      "title": "夏日穿搭分享·第58期",
+      "tags": [
+        "教育",
+        "游戏",
+        "穿搭"
+      ],
+      "play_count": 471,
+      "like_count": 27,
+      "publish_time": "2024-11-27 16:00",
+      "duration": 148,
+      "author": "静静"
+    },
+    {
+      "video_id": "v018",
+      "title": "萌宠日常记录·第46期",
+      "tags": [
+        "音乐",
+        "旅行"
+      ],
+      "play_count": 20554,
+      "like_count": 1145,
+      "publish_time": "2024-11-29 07:07",
+      "duration": 237,
+      "author": "柚子"
+    },
+    {
+      "video_id": "v032",
+      "title": "居家健身动作·第79期",
+      "tags": [
+        "音乐",
+        "穿搭",
+        "健身"
+      ],
+      "play_count": 837,
+      "like_count": 79,
+      "publish_time": "2024-11-28 05:16",
+      "duration": 231,
+      "author": "柚子"
+    },
+    {
+      "video_id": "v010",
+      "title": "夏日穿搭分享·第40期",
+      "tags": [
+        "旅行",
+        "科技",
+        "美食"
+      ],
+      "play_count": 353,
+      "like_count": 40,
+      "publish_time": "2024-12-05 17:02",
+      "duration": 273,
+      "author": "大熊"
+    },
+    {
+      "video_id": "v056",
+      "title": "高效学习法·第26期",
+      "tags": [
+        "音乐",
+        "美食"
+      ],
+      "play_count": 225,
+      "like_count": 32,
+      "publish_time": "2024-12-05 08:10",
+      "duration": 177,
+      "author": "晴天"
+    },
+    {
+      "video_id": "v011",
+      "title": "新手机上手体验·第61期",
+      "tags": [
+        "旅行",
+        "宠物",
+        "游戏"
+      ],
+      "play_count": 826,
+      "like_count": 76,
+      "publish_time": "2024-11-29 16:03",
+      "duration": 227,
+      "author": "阿哲"
+    },
+    {
+      "video_id": "v055",
+      "title": "热门游戏攻略·第77期",
+      "tags": [
+        "音乐",
+        "游戏"
+      ],
+      "play_count": 215577,
+      "like_count": 12759,
+      "publish_time": "2024-12-08 14:43",
+      "duration": 68,
+      "author": "静静"
+    },
+    {
+      "video_id": "v048",
+      "title": "露营装备测评·第46期",
+      "tags": [
+        "音乐",
+        "穿搭",
+        "科技"
+      ],
+      "play_count": 32081,
+      "like_count": 235,
+      "publish_time": "2024-11-30 05:02",
+      "duration": 55,
+      "author": "木子"
+    },
+    {
+      "video_id": "v002",
+      "title": "编程入门·第68期",
+      "tags": [
+        "宠物",
+        "健身"
+      ],
+      "play_count": 737,
+      "like_count": 70,
+      "publish_time": "2024-12-05 07:57",
+      "duration": 15,
+      "author": "柚子"
+    },
+    {
+      "video_id": "v019",
+      "title": "周末徒步 vlog·第50期",
+      "tags": [
+        "健身",
+        "音乐",
+        "宠物"
+      ],
+      "play_count": 275647,
+      "like_count": 7587,
+      "publish_time": "2024-11-29 20:46",
+      "duration": 13,
+      "author": "大熊"
+    },
+    {
+      "video_id": "v023",
+      "title": "编程入门·第3期",
+      "tags": [
+        "影视",
+        "教育"
+      ],
+      "play_count": 23208,
+      "like_count": 739,
+      "publish_time": "2024-11-28 09:08",
+      "duration": 228,
+      "author": "静静"
+    },
+    {
+      "video_id": "v036",
+      "title": "夏日穿搭分享·第70期",
+      "tags": [
+        "穿搭"
+      ],
+      "play_count": 430,
+      "like_count": 8,
+      "publish_time": "2024-12-07 20:05",
+      "duration": 248,
+      "author": "柚子"
+    },
+    {
+      "video_id": "v035",
+      "title": "高效学习法·第74期",
+      "tags": [
+        "穿搭"
+      ],
+      "play_count": 474259,
+      "like_count": 44669,
+      "publish_time": "2024-12-05 12:03",
+      "duration": 199,
+      "author": "老周"
+    },
+    {
+      "video_id": "v022",
+      "title": "摄影构图技巧·第80期",
+      "tags": [
+        "科技"
+      ],
+      "play_count": 528156,
+      "like_count": 66093,
+      "publish_time": "2024-12-04 14:01",
+      "duration": 296,
+      "author": "木子"
+    },
+    {
+      "video_id": "v014",
+      "title": "摄影构图技巧·第22期",
+      "tags": [
+        "教育",
+        "影视"
+      ],
+      "play_count": 143320,
+      "like_count": 1939,
+      "publish_time": "2024-12-01 16:03",
+      "duration": 36,
+      "author": "老周"
+    },
+    {
+      "video_id": "v042",
+      "title": "居家健身动作·第28期",
+      "tags": [
+        "健身"
+      ],
+      "play_count": 458939,
+      "like_count": 17345,
+      "publish_time": "2024-11-30 23:15",
+      "duration": 298,
+      "author": "老周"
+    },
+    {
+      "video_id": "v017",
+      "title": "高分电影解说·第70期",
+      "tags": [
+        "美食",
+        "音乐"
+      ],
+      "play_count": 299527,
+      "like_count": 16156,
+      "publish_time": "2024-11-25 14:41",
+      "duration": 273,
+      "author": "阿哲"
+    },
+    {
+      "video_id": "v041",
+      "title": "编程入门·第95期",
+      "tags": [
+        "音乐",
+        "游戏",
+        "宠物"
+      ],
+      "play_count": 41120,
+      "like_count": 3573,
+      "publish_time": "2024-12-03 06:26",
+      "duration": 96,
+      "author": "小B"
+    },
+    {
+      "video_id": "v024",
+      "title": "厨房小技巧·第32期",
+      "tags": [
+        "影视"
+      ],
+      "play_count": 79816,
+      "like_count": 2866,
+      "publish_time": "2024-12-03 20:37",
+      "duration": 54,
+      "author": "小A"
+    },
+    {
+      "video_id": "v058",
+      "title": "新手机上手体验·第8期",
+      "tags": [
+        "旅行"
+      ],
+      "like_count": 53529,
+      "publish_time": "2024-11-25 03:15",
+      "duration": 281,
+      "author": "晴天"
+    },
+    {
+      "video_id": "v006",
+      "title": "厨房小技巧·第92期",
+      "tags": [
+        "宠物",
+        "影视",
+        "穿搭"
+      ],
+      "play_count": 27760,
+      "like_count": 385,
+      "publish_time": "2024-12-05 18:08",
+      "duration": 196,
+      "author": "柚子"
+    },
+    {
+      "video_id": "v026",
+      "title": "厨房小技巧·第10期",
+      "tags": [
+        "宠物",
+        "旅行"
+      ],
+      "play_count": 31547,
+      "like_count": 3358,
+      "publish_time": "2024-12-02 11:38",
+      "duration": 185,
+      "author": "静静"
+    },
+    {
+      "video_id": "v068",
+      "title": "露营装备测评·第75期",
+      "tags": [
+        "音乐",
+        "游戏"
+      ],
+      "play_count": -50,
+      "like_count": 83,
+      "publish_time": "2024-11-30 10:22",
+      "duration": 292,
+      "author": "静静"
+    },
+    {
+      "video_id": "v039",
+      "title": "厨房小技巧·第51期",
+      "tags": [
+        "音乐",
+        "科技",
+        "旅行"
+      ],
+      "play_count": 508,
+      "like_count": 68,
+      "publish_time": "2024-12-08 09:08",
+      "duration": 207,
+      "author": "小A"
+    },
+    {
+      "video_id": "v060",
+      "title": "居家健身动作·第30期",
+      "tags": [
+        "宠物",
+        "健身"
+      ],
+      "play_count": -50,
+      "like_count": 91,
+      "publish_time": "2024-12-01 22:09",
+      "duration": 106,
+      "author": "阿哲"
+    },
+    {
+      "video_id": "v037",
+      "title": "翻唱热门歌曲·第95期",
+      "tags": [
+        "教育",
+        "美食"
+      ],
+      "play_count": 99160,
+      "like_count": 9967,
+      "publish_time": "2024-11-29 22:18",
+      "duration": 270,
+      "author": "柚子"
+    },
+    {
+      "video_id": "v025",
+      "title": "居家健身动作·第63期",
+      "tags": [
+        "美食",
+        "宠物"
+      ],
+      "play_count": 40803,
+      "like_count": 3328,
+      "publish_time": "2024-11-25 04:54",
+      "duration": 12,
+      "author": "晴天"
+    },
+    {
+      "video_id": "v016",
+      "title": "露营装备测评·第75期",
+      "tags": [
+        "影视"
+      ],
+      "play_count": 43466,
+      "like_count": 2447,
+      "publish_time": "2024-11-25 11:26",
+      "duration": 254,
+      "author": "静静"
+    },
+    {
+      "video_id": "v047",
+      "title": "新手机上手体验·第76期",
+      "tags": [
+        "音乐",
+        "影视",
+        "美食"
+      ],
+      "play_count": 81616,
+      "like_count": 2512,
+      "publish_time": "2024-12-07 01:08",
+      "duration": 156,
+      "author": "大熊"
+    },
+    {
+      "video_id": "v001",
+      "title": "高效学习法·第34期",
+      "tags": [
+        "游戏",
+        "影视"
+      ],
+      "play_count": 47726,
+      "like_count": 4880,
+      "publish_time": "2024-12-07 13:50",
+      "duration": 287,
+      "author": "静静"
+    },
+    {
+      "video_id": "v061",
+      "title": "周末徒步 vlog·第27期",
+      "tags": [
+        "教育"
+      ],
+      "play_count": 0,
+      "like_count": 664687,
+      "publish_time": "2024-12-08 18:15",
+      "duration": 136,
+      "author": "小A"
+    },
+    {
+      "video_id": "v067",
+      "title": "厨房小技巧·第87期",
+      "tags": [
+        "音乐",
+        "美食"
+      ],
+      "play_count": "abc",
+      "like_count": 1428,
+      "publish_time": "2024-11-27 17:14",
+      "duration": 216,
+      "author": "大熊"
+    },
+    {
+      "video_id": "v052",
+      "title": "热门游戏攻略·第66期",
+      "tags": [
+        "健身",
+        "影视",
+        "穿搭"
+      ],
+      "play_count": 917,
+      "like_count": 26,
+      "publish_time": "2024-12-02 18:59",
+      "duration": 16,
+      "author": "柚子"
+    },
+    {
+      "video_id": "v034",
+      "title": "翻唱热门歌曲·第54期",
+      "tags": [
+        "科技",
+        "穿搭",
+        "宠物"
+      ],
+      "play_count": 52982,
+      "like_count": 2964,
+      "publish_time": "2024-11-25 08:42",
+      "duration": 117,
+      "author": "小C"
+    },
+    {
+      "video_id": "v015",
+      "title": "编程入门·第93期",
+      "tags": [
+        "音乐",
+        "宠物",
+        "美食"
+      ],
+      "play_count": 681,
+      "like_count": 19,
+      "publish_time": "2024-11-27 22:43",
+      "duration": 228,
+      "author": "晴天"
+    },
+    {
+      "video_id": "v065",
+      "title": "",
+      "tags": [
+        "健身",
+        "科技"
+      ],
+      "play_count": 748,
+      "like_count": 71,
+      "publish_time": "2024-11-26 01:01",
+      "duration": 291,
+      "author": "小B"
+    }
+  ],
+  "meta": {
+    "count": 68,
+    "dirty_count": 12,
+    "date_range": "2024-11-25 ~ 2024-12-08",
+    "note": "含脏数据的原始数据集"
+  }
+}
