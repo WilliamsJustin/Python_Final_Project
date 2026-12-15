@@ -1,0 +1,173 @@
+{
+  "raw_count": 68,
+  "clean_count": 57,
+  "dirty_stats": {
+    "标题空": 2,
+    "播放异常": 8,
+    "时间错误": 1
+  },
+  "high_traffic": {
+    "threshold": 100000,
+    "high_video_count": 19,
+    "top_tags": [
+      {
+        "tag": "音乐",
+        "high_count": 6,
+        "all_count": 15,
+        "preference_pct": 2.67
+      },
+      {
+        "tag": "健身",
+        "high_count": 6,
+        "all_count": 10,
+        "preference_pct": 6.91
+      },
+      {
+        "tag": "宠物",
+        "high_count": 5,
+        "all_count": 18,
+        "preference_pct": -2.43
+      },
+      {
+        "tag": "游戏",
+        "high_count": 5,
+        "all_count": 11,
+        "preference_pct": 3.5
+      },
+      {
+        "tag": "穿搭",
+        "high_count": 4,
+        "all_count": 13,
+        "preference_pct": -0.76
+      },
+      {
+        "tag": "教育",
+        "high_count": 4,
+        "all_count": 11,
+        "preference_pct": 0.93
+      },
+      {
+        "tag": "影视",
+        "high_count": 3,
+        "all_count": 12,
+        "preference_pct": -2.48
+      },
+      {
+        "tag": "美食",
+        "high_count": 3,
+        "all_count": 10,
+        "preference_pct": -0.78
+      },
+      {
+        "tag": "科技",
+        "high_count": 2,
+        "all_count": 11,
+        "preference_pct": -4.19
+      },
+      {
+        "tag": "旅行",
+        "high_count": 1,
+        "all_count": 7,
+        "preference_pct": -3.37
+      }
+    ],
+    "most_preferred": [
+      {
+        "tag": "健身",
+        "high_count": 6,
+        "all_count": 10,
+        "preference_pct": 6.91
+      },
+      {
+        "tag": "游戏",
+        "high_count": 5,
+        "all_count": 11,
+        "preference_pct": 3.5
+      },
+      {
+        "tag": "音乐",
+        "high_count": 6,
+        "all_count": 15,
+        "preference_pct": 2.67
+      }
+    ]
+  },
+  "slot_play": [
+    {
+      "slot": "上午",
+      "count": 17,
+      "avg_play": 648715.0,
+      "median_play": 41120,
+      "max_play": 3967850
+    },
+    {
+      "slot": "下午",
+      "count": 19,
+      "avg_play": 457098.5,
+      "median_play": 215577,
+      "max_play": 4478433
+    },
+    {
+      "slot": "晚间",
+      "count": 14,
+      "avg_play": 89886.1,
+      "median_play": 7961.5,
+      "max_play": 458939
+    },
+    {
+      "slot": "凌晨",
+      "count": 7,
+      "avg_play": 28400.3,
+      "median_play": 32081,
+      "max_play": 81616
+    }
+  ],
+  "weekday_weekend": {
+    "weekday": {
+      "count": 39,
+      "avg_play": 268768.2,
+      "avg_like": 22919.1,
+      "like_rate": 8.53
+    },
+    "weekend": {
+      "count": 18,
+      "avg_play": 593793.1,
+      "avg_like": 48391.0,
+      "like_rate": 8.15
+    }
+  },
+  "tag_slot_cross": [
+    {
+      "combo": "下午 + 美食",
+      "avg_play": 1592771.0,
+      "count": 3
+    },
+    {
+      "combo": "上午 + 科技",
+      "avg_play": 1340446.7,
+      "count": 3
+    },
+    {
+      "combo": "上午 + 宠物",
+      "avg_play": 1170696.5,
+      "count": 8
+    },
+    {
+      "combo": "上午 + 穿搭",
+      "avg_play": 1116915.2,
+      "count": 4
+    },
+    {
+      "combo": "上午 + 音乐",
+      "avg_play": 961880.0,
+      "count": 6
+    }
+  ],
+  "conclusions": [
+    "数据质量：共 68 条原始数据，清洗后保留 57 条，剔除脏数据 11 条，占比 16.2%。",
+    "高流量特征：高流量视频最常出现的标签是 音乐、健身、宠物；其中「健身」偏好度最高，在高流量中的占比比全体高 6.91 个百分点。",
+    "时段规律：平均播放量最高的时段是上午（648715），最低是凌晨（28400）。",
+    "工作日/休息日：休息日平均播放量比工作日高 120.9%，休息日点赞率 8.15%、工作日点赞率 8.53%。",
+    "综合建议：内容发布应优先安排在上午时段，并聚焦高流量偏好话题标签，以提升整体曝光与互动。"
+  ]
+}
