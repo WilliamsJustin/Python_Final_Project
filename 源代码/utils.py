@@ -291,7 +291,7 @@ def analyze_weekday_weekend(videos):
 
 
 def analyze_tag_slot_cross(videos):
-    """分析 4（加分）：标签 × 时段交叉分析。
+    """分析 4：标签 × 时段交叉分析。
 
     找出"时段 + 标签"组合的平均播放量，输出 Top 5。
 
